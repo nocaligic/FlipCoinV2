@@ -33,9 +33,22 @@ FlipCoin/
 └── README.md              # This file
 ```
 
-## 🌐 Live Deployments
+## 🌐 Live Deployments & Branches
 
-- **Landing Page**: https://flip-coin-landing.vercel.app
+### 🎯 Branch Structure
+Each major component has its own deployment branch:
+
+| Branch | Purpose | Deployment | Status |
+|--------|---------|------------|--------|
+| `main` | Development & coordination | - | 🚧 Active |
+| `deploy-landing-page` | Landing page only | [flip-coin-landing.vercel.app](https://flip-coin-landing.vercel.app) | ✅ Live |
+| `deploy-game` | Game platform only | Coming soon | 🚧 Ready |
+| `landing-page` | Legacy (deprecated) | - | 📦 Archived |
+
+### 🚀 Deployment Strategy
+- **Landing Page**: Deploy from `deploy-landing-page` branch (clean, no extra folders)
+- **Game Platform**: Will deploy from `deploy-game` branch when ready
+- **Development**: Use `main` branch for coordinated development
 
 ## 📱 Social Links
 
