@@ -1,28 +1,16 @@
 {
   "name": "flip-coin-landing",
   "version": "1.0.0",
-  "description": "Landing page for $FLIP COIN - Player vs Player meme coin battle platform",
+  "description": "Landing page for $FLIP COIN",
   "main": "index.html",
   "scripts": {
-    "start": "serve",
-    "dev": "serve -s . -l 3000",
-    "build": "echo 'Static site - no build needed'",
-    "deploy": "vercel --prod"
+    "start": "serve"
   },
   "keywords": [
     "flip",
     "coin",
-    "crypto",
-    "meme",
-    "pump.fun",
-    "landing-page",
-    "coming-soon"
+    "crypto"
   ],
-  "author": "nocaligic",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/nocaligic/FlipCoin.git"
-  },
-  "homepage": "https://flipcoin.vercel.app"
+  "author": "",
+  "license": "ISC"
 }
