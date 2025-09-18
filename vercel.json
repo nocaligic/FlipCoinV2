@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "name": "flip-coin-landing",
   "builds": [
     {
       "src": "index.html",
