@@ -1,79 +1,55 @@
 # $FLIP COIN - Landing Page
 
-> **This is the LANDING PAGE branch** - The initial marketing/coming soon page for $FLIP COIN
+This is the landing page for **$FLIP COIN**, a player-vs-player meme coin battle platform where holders can challenge each other to coin flip duels.
 
-## 🎯 Project Overview
+## 🎯 About $FLIP COIN
 
-$FLIP COIN is a player-vs-player meme coin battle platform built around a simple concept: holders of $FLIP tokens can challenge each other to coin flip duels where the winner takes the loser's staked tokens.
+$FLIP COIN is built around a simple concept: holders of $FLIP tokens can challenge each other to coin flip duels where the winner takes the loser's staked tokens. It's pure player-vs-player competition with no house edge.
 
-## 🌟 Current Status
+### How it Works
+1. Players buy $FLIP tokens on Pump.fun
+2. Two players with $FLIP tokens get matched
+3. Both players stake an agreed amount of tokens
+4. Each player chooses heads or tails
+5. A literal coin flip determines the winner
+6. Winner receives all staked tokens
 
-**This repository contains the LANDING PAGE only.** This is a "Coming Soon" page that showcases the concept and builds anticipation for the full application.
+## 🚀 Features
 
-### What's Included
-- ✨ Animated bouncing coin graphics
-- 🎨 Crayon-style hand-drawn aesthetic
-- 📱 Fully responsive design
-- ℹ️ Interactive info modal explaining the concept
-- 🔗 Social media links (X/Twitter, Pump.fun)
-- 🚀 "Coming Soon" section
+- **Animated Coin Physics**: Interactive bouncing coins with collision detection
+- **Crayon Paper Aesthetic**: Hand-drawn, colorful design
+- **Responsive Design**: Works on desktop and mobile
+- **Info Modal**: Complete explanation of the platform
+- **Social Links**: Connect to X (Twitter) and Pump.fun
 
-## 🎮 Core Concept
+## 🛠 Technology Stack
 
-1. **Players buy $FLIP tokens** on Pump.fun
-2. **Two players with $FLIP tokens** get matched
-3. **Both players stake** an agreed amount of tokens
-4. **Each player chooses** heads or tails
-5. **A literal coin flip** determines the winner
-6. **Winner receives** all staked tokens
+- **HTML5**: Semantic structure
+- **CSS3**: Advanced animations and responsive design
+- **Vanilla JavaScript**: Interactive coin physics and modal functionality
+- **Custom Font**: Brushink for authentic hand-drawn feel
 
-## ⚠️ Important Notes
+## 📱 Social Links
 
-- This is **NOT** the full application - it's the marketing landing page
-- The actual game mechanics and smart contracts will be developed separately
-- This page serves to build community and explain the concept
-- Built with pure HTML, CSS, and JavaScript (no frameworks)
+- [X (Twitter)](https://x.com/nocaligic)
+- [Pump.fun Profile](https://pump.fun/profile/nocaligic?tab=balances)
 
-## 🚀 Deployment
+## 🚨 Important Notice
 
-This landing page is designed to be deployed on Vercel for maximum performance and global CDN distribution.
+This is a landing page for an upcoming platform. The actual $FLIP COIN battleground is coming soon!
 
-## 📁 File Structure
+## ⚠️ Risk Warning
 
-```
-├── index.html          # Main HTML file
-├── styles.css          # All styling and animations
-├── script.js           # Interactive features and coin physics
-├── flipcoin.png        # Main coin graphic
-├── flipcoin banner.png # Banner image
-├── Brushink-Regular.otf # Custom font
-└── README.md           # This file
-```
+$FLIP COIN involves financial risk. Players can lose their entire staked amount. Please be aware of:
+- Financial loss potential
+- Addiction risks
+- Regulatory uncertainty
+- Technical risks
 
-## 🎨 Design Features
+## 📄 License
 
-- **Hand-drawn aesthetic** with custom Brushink font
-- **Physics-based coin animations** with collision detection
-- **Crayon-style backgrounds** with paper texture
-- **Responsive design** for all device sizes
-- **Interactive elements** with hover effects and animations
-
-## 🔗 Links
-
-- **X (Twitter)**: [@nocaligic](https://x.com/nocaligic)
-- **Pump.fun**: [Profile](https://pump.fun/profile/nocaligic?tab=balances)
-
-## 📝 Development Notes
-
-This landing page uses:
-- Pure CSS animations and keyframes
-- JavaScript physics simulation for coin bouncing
-- Custom font loading
-- Responsive design principles
-- No external dependencies
+This project is open source and available under the ISC License.
 
 ---
 
-**Branch**: `landing-page`  
-**Purpose**: Marketing/Coming Soon Page  
-**Status**: Ready for deployment
+**Built with 💎 by nocaligic**
