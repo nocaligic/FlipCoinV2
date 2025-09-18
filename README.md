@@ -1,65 +1,47 @@
-# $FLIP COIN
+# $FLIP COIN - Landing Page
 
-**$FLIP COIN** is a player-vs-player meme coin battle platform where holders can challenge each other to coin flip duels. It's pure player-vs-player competition with no house edge.
+This is the beautiful landing page for **$FLIP COIN**, showcasing the upcoming player-vs-player meme coin battle platform.
 
-## 🎯 About $FLIP COIN
+## 🎨 Features
 
-$FLIP COIN is built around a simple concept: holders of $FLIP tokens can challenge each other to coin flip duels where the winner takes the loser's staked tokens. It's pure player-vs-player competition with no house edge.
+- ✨ **Animated Bouncing Coins**: Physics-based collision detection
+- 🎨 **Hand-drawn Aesthetic**: Crayon paper background with Brushink font
+- 📱 **Responsive Design**: Works perfectly on desktop and mobile
+- ℹ️ **Interactive Info Modal**: Complete platform explanation
+- 🔗 **Social Links**: Connect to X (Twitter) and Pump.fun
+- 🎯 **Coming Soon Section**: Teases the upcoming battleground
 
-### How it Works
-1. Players buy $FLIP tokens on Pump.fun
-2. Two players with $FLIP tokens get matched
-3. Both players stake an agreed amount of tokens
-4. Each player chooses heads or tails
-5. A literal coin flip determines the winner
-6. Winner receives all staked tokens
+## 🛠 Technology Stack
 
-## 📁 Repository Structure
+- **HTML5**: Semantic structure
+- **CSS3**: Advanced animations and responsive design
+- **Vanilla JavaScript**: Interactive coin physics and modal functionality
+- **Custom Font**: Brushink for authentic hand-drawn feel
+
+## 🚀 Deployment
+
+This landing page is automatically deployed to Vercel:
+- **Live URL**: https://flip-coin-landing.vercel.app
+- **Auto-deploy**: Triggered on every push to `landing-page` branch
+
+## 📁 File Structure
 
 ```
-FlipCoin/
-├── landing-page/          # Beautiful landing page (LIVE)
-│   ├── index.html         # Main landing page
-│   ├── styles.css         # Crayon paper aesthetic
-│   ├── script.js          # Interactive animations
-│   ├── assets/            # Images, fonts, etc.
-│   └── vercel.json        # Deployment config
-├── game/                  # Main game application (COMING SOON)
-│   ├── frontend/          # React/Next.js interface
-│   ├── backend/           # Node.js API server
-│   ├── contracts/         # Smart contracts
-│   └── docs/              # Game documentation
-├── shared/                # Shared utilities & components
-└── README.md              # This file
+landing-page/
+├── index.html              # Main HTML file
+├── styles.css              # All styling and animations  
+├── script.js               # Coin physics and modal logic
+├── vercel.json             # Vercel deployment config
+├── assets/                 # Static assets
+│   ├── flipcoin.png        # Coin image for animations
+│   ├── flipcoin-banner.png # Main banner image
+│   └── Brushink-Regular.otf # Custom hand-drawn font
+└── README.md               # This file
 ```
 
-## 🌐 Live Deployments
+## 🎮 What's Next?
 
-- **Landing Page**: https://flip-coin-landing.vercel.app
-
-## 📱 Social Links
-
-- [X (Twitter)](https://x.com/nocaligic)
-- [Pump.fun Profile](https://pump.fun/profile/nocaligic?tab=balances)
-
-## 🚀 Development Status
-
-- ✅ **Landing Page**: Complete and deployed
-- 🚧 **Game Platform**: In development
-- 🚧 **Smart Contracts**: Planning phase
-- 🚧 **Backend API**: Planning phase
-
-## ⚠️ Risk Warning
-
-$FLIP COIN involves financial risk. Players can lose their entire staked amount. Please be aware of:
-- Financial loss potential
-- Addiction risks
-- Regulatory uncertainty
-- Technical risks
-
-## 📄 License
-
-This project is open source and available under the ISC License.
+This landing page sets the stage for the full $FLIP COIN battle platform. When ready, the main game will be built in the `../game/` directory while this landing page continues to serve as the entry point.
 
 ---
 
