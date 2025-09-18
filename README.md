@@ -1,6 +1,6 @@
-# $FLIP COIN - Landing Page
+# $FLIP COIN
 
-This is the landing page for **$FLIP COIN**, a player-vs-player meme coin battle platform where holders can challenge each other to coin flip duels.
+**$FLIP COIN** is a player-vs-player meme coin battle platform where holders can challenge each other to coin flip duels. It's pure player-vs-player competition with no house edge.
 
 ## 🎯 About $FLIP COIN
 
@@ -14,29 +14,40 @@ $FLIP COIN is built around a simple concept: holders of $FLIP tokens can challen
 5. A literal coin flip determines the winner
 6. Winner receives all staked tokens
 
-## 🚀 Features
+## 📁 Repository Structure
 
-- **Animated Coin Physics**: Interactive bouncing coins with collision detection
-- **Crayon Paper Aesthetic**: Hand-drawn, colorful design
-- **Responsive Design**: Works on desktop and mobile
-- **Info Modal**: Complete explanation of the platform
-- **Social Links**: Connect to X (Twitter) and Pump.fun
+```
+FlipCoin/
+├── landing-page/          # Beautiful landing page (LIVE)
+│   ├── index.html         # Main landing page
+│   ├── styles.css         # Crayon paper aesthetic
+│   ├── script.js          # Interactive animations
+│   ├── assets/            # Images, fonts, etc.
+│   └── vercel.json        # Deployment config
+├── game/                  # Main game application (COMING SOON)
+│   ├── frontend/          # React/Next.js interface
+│   ├── backend/           # Node.js API server
+│   ├── contracts/         # Smart contracts
+│   └── docs/              # Game documentation
+├── shared/                # Shared utilities & components
+└── README.md              # This file
+```
 
-## 🛠 Technology Stack
+## 🌐 Live Deployments
 
-- **HTML5**: Semantic structure
-- **CSS3**: Advanced animations and responsive design
-- **Vanilla JavaScript**: Interactive coin physics and modal functionality
-- **Custom Font**: Brushink for authentic hand-drawn feel
+- **Landing Page**: https://flip-coin-landing.vercel.app
 
 ## 📱 Social Links
 
 - [X (Twitter)](https://x.com/nocaligic)
 - [Pump.fun Profile](https://pump.fun/profile/nocaligic?tab=balances)
 
-## 🚨 Important Notice
+## 🚀 Development Status
 
-This is a landing page for an upcoming platform. The actual $FLIP COIN battleground is coming soon!
+- ✅ **Landing Page**: Complete and deployed
+- 🚧 **Game Platform**: In development
+- 🚧 **Smart Contracts**: Planning phase
+- 🚧 **Backend API**: Planning phase
 
 ## ⚠️ Risk Warning
 
